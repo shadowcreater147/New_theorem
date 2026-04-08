@@ -1,4 +1,4 @@
-import Mathlib
+import Mathlib.Algebra.Group.Hom.Basic
 
 variable {G H : Type*} [Group G] [Group H] (f : G →* H)
 
