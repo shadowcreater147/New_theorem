@@ -6,6 +6,6 @@ package myTheorems where
 
 require mathlib from git
   "https://github.com/leanprover-community/mathlib4" @
-  "29dcec074de168ac2bf835a77ef68bbe069194c5"
+  "c211948581bde9846a99e32d97a03f0d5307c31e"
 
 lean_lib MyTheorems
